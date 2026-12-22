@@ -1,0 +1,10 @@
+[2026-12-22T09:52:31.742+0000] {python.py:309} INFO - Condition result is True
+[2026-12-22T09:52:31.800+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=monitor map_index=-1
+[2026-12-22T09:52:52.981+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=automl map_index=-1
+[2026-12-22T09:53:01.193+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=staging map_index=-1
+[2026-12-22T09:53:11.392+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=ab map_index=-1
+[2026-12-22T09:53:11.401+0000] {dagrun.py:905} INFO - DagRun Finished: dag_id=digits, execution_date=2026-12-21 00:00:00+00:00, run_id=manual__2026-12-21T00:00:00+00:00, run_start_date=2026-12-21 00:00:00+00:00, run_end_date=2026-12-22 09:53:11.400796+00:00, run_duration=121991.400796, state=success, external_trigger=False, run_type=manual, data_interval_start=2026-12-20 00:00:00+00:00, data_interval_end=2026-12-21 00:00:00+00:00, dag_hash=None
+[2026-12-22T09:53:20.508+0000] {python.py:309} INFO - Condition result is False
+[2026-12-22T09:53:20.510+0000] {python.py:336} INFO - Skipping downstream tasks
+[2026-12-22T09:53:20.610+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=monitor map_index=-1
+[2026-12-22T09:53:20.617+0000] {dagrun.py:905} INFO - DagRun Finished: dag_id=digits, execution_date=2026-12-22 00:00:00+00:00, run_id=manual__2026-12-22T00:00:00+00:00, run_start_date=2026-12-22 00:00:00+00:00, run_end_date=2026-12-22 09:53:20.617584+00:00, run_duration=35600.617584, state=success, external_trigger=False, run_type=manual, data_interval_start=2026-12-21 00:00:00+00:00, data_interval_end=2026-12-22 00:00:00+00:00, dag_hash=None

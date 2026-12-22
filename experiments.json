@@ -1,0 +1,203 @@
+{
+  "89ef275f075c465bb3e9edfd42d304f8": {
+    "name": "Session Initialized 98cc",
+    "params": {
+      "Session id": "42",
+      "Target": "target",
+      "Target type": "Binary",
+      "Original data shape": "(747, 65)",
+      "Transformed data shape": "(747, 65)",
+      "Transformed train set shape": "(522, 65)",
+      "Transformed test set shape": "(225, 65)",
+      "Numeric features": "64",
+      "Preprocess": "True",
+      "Imputation type": "simple",
+      "Numeric imputation": "mean",
+      "Categorical imputation": "mode",
+      "Fold Generator": "StratifiedKFold",
+      "Fold Number": "5",
+      "CPU Jobs": "1",
+      "Use GPU": "False",
+      "Log Experiment": "MlflowLogger",
+      "Experiment Name": "digits",
+      "USI": "98cc"
+    },
+    "latest_metrics": {}
+  },
+  "0bf096080123446a9d66a0bf7bd4748a": {
+    "name": "K Neighbors Classifier",
+    "params": {
+      "algorithm": "auto",
+      "leaf_size": "30",
+      "metric": "minkowski",
+      "metric_params": "None",
+      "n_jobs": "1",
+      "n_neighbors": "5",
+      "p": "2",
+      "weights": "uniform"
+    },
+    "latest_metrics": {
+      "Accuracy": 0.9847,
+      "AUC": 0.9991,
+      "Recall": 0.994,
+      "Prec.": 0.9823,
+      "F1": 0.9881,
+      "Kappa": 0.9666,
+      "MCC": 0.9669,
+      "TT": 0.084
+    }
+  },
+  "fd8667aa83a348dd8a96d7aa31940477": {
+    "name": "Random Forest Classifier",
+    "params": {
+      "bootstrap": "True",
+      "ccp_alpha": "0.0",
+      "class_weight": "None",
+      "criterion": "gini",
+      "max_depth": "None",
+      "max_features": "sqrt",
+      "max_leaf_nodes": "None",
+      "max_samples": "None",
+      "min_impurity_decrease": "0.0",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "min_weight_fraction_leaf": "0.0",
+      "monotonic_cst": "None",
+      "n_estimators": "100",
+      "n_jobs": "1",
+      "oob_score": "False",
+      "random_state": "42",
+      "verbose": "0",
+      "warm_start": "False"
+    },
+    "latest_metrics": {
+      "Accuracy": 0.9675,
+      "AUC": 0.9967,
+      "Recall": 0.9819,
+      "Prec.": 0.9678,
+      "F1": 0.9746,
+      "Kappa": 0.9292,
+      "MCC": 0.9301,
+      "TT": 0.2
+    }
+  },
+  "32f7fdf0a17c41cc9a62e587dc289cd0": {
+    "name": "Decision Tree Classifier",
+    "params": {
+      "ccp_alpha": "0.0",
+      "class_weight": "None",
+      "criterion": "gini",
+      "max_depth": "None",
+      "max_features": "None",
+      "max_leaf_nodes": "None",
+      "min_impurity_decrease": "0.0",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "min_weight_fraction_leaf": "0.0",
+      "monotonic_cst": "None",
+      "random_state": "42",
+      "splitter": "best"
+    },
+    "latest_metrics": {
+      "Accuracy": 0.9004,
+      "AUC": 0.8888,
+      "Recall": 0.9308,
+      "Prec.": 0.9157,
+      "F1": 0.9225,
+      "Kappa": 0.7829,
+      "MCC": 0.7851,
+      "TT": 0.034
+    }
+  },
+  "9fe2ff2fbd4a47aaa0dcb04eb9a0e853": {
+    "name": "Logistic Regression",
+    "params": {
+      "C": "1.0",
+      "class_weight": "None",
+      "dual": "False",
+      "fit_intercept": "True",
+      "intercept_scaling": "1",
+      "l_ratio": "None",
+      "max_iter": "1000",
+      "multi_class": "auto",
+      "n_jobs": "None",
+      "penalty": "l2",
+      "random_state": "42",
+      "solver": "lbfgs",
+      "tol": "0.0001",
+      "verbose": "0",
+      "warm_start": "False"
+    },
+    "latest_metrics": {
+      "Accuracy": 0.8774,
+      "AUC": 0.9393,
+      "Recall": 0.9101,
+      "Prec.": 0.9022,
+      "F1": 0.9051,
+      "Kappa": 0.7319,
+      "MCC": 0.7353,
+      "TT": 0.256
+    }
+  },
+  "c6a1b7a7aa5847ce831207385c7beaeb": {
+    "name": "Naive Bayes",
+    "params": {
+      "priors": "None",
+      "var_smoothing": "1e-09"
+    },
+    "latest_metrics": {
+      "Accuracy": 0.6685,
+      "AUC": 0.8427,
+      "Recall": 0.9609,
+      "Prec.": 0.667,
+      "F1": 0.7871,
+      "Kappa": 0.1356,
+      "MCC": 0.2039,
+      "TT": 0.026
+    }
+  },
+  "66e03f3806aa44b6b9496acddbcd2d91": {
+    "name": "K Neighbors Classifier",
+    "params": {
+      "algorithm": "auto",
+      "leaf_size": "30",
+      "metric": "minkowski",
+      "metric_params": "None",
+      "n_jobs": "1",
+      "n_neighbors": "5",
+      "p": "2",
+      "weights": "uniform"
+    },
+    "latest_metrics": {
+      "TT": 0.02
+    }
+  },
+  "a060b55c012c451ab69488ecfef1706f": {
+    "name": "winner",
+    "params": {
+      "algorithm": "auto",
+      "leaf_size": "30",
+      "metric": "minkowski",
+      "metric_params": "None",
+      "n_jobs": "1",
+      "n_neighbors": "5",
+      "p": "2",
+      "weights": "uniform"
+    },
+    "latest_metrics": {
+      "Accuracy": 0.9847,
+      "AUC": 0.9991,
+      "Recall": 0.994,
+      "Prec.": 0.9823,
+      "F1": 0.9881,
+      "Kappa": 0.9666,
+      "MCC": 0.9669,
+      "seconds": 0.084
+    }
+  },
+  "65cc32bf9e344c2d8dc97b055c132df4": {
+    "name": "baseline",
+    "params": {},
+    "latest_metrics": {}
+  }
+}

@@ -1,0 +1,8 @@
+.venv/
+queue/
+__pycache__/
+mlruns/
+*.db
+*.pkl
+logs.log
+.env
